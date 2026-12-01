@@ -1,0 +1,24 @@
+{
+  "name": "tedkulp-skills",
+  "owner": {
+    "name": "Ted Kulp"
+  },
+  "metadata": {
+    "description": "Claude Code skills by Ted Kulp"
+  },
+  "plugins": [
+    {
+      "name": "tedkulp",
+      "description": "git-secret-audit, token-audit, file-idea, implement-next, implement-batch",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./git-secret-audit",
+        "./token-audit",
+        "./file-idea",
+        "./implement-next",
+        "./implement-batch"
+      ]
+    }
+  ]
+}

@@ -4,7 +4,20 @@ Claude Code skills I've written.
 
 ## Install
 
-Clone anywhere, then symlink each skill you want into `~/.claude/skills/`:
+As a plugin (skills are namespaced, e.g. `/tedkulp:implement-next`):
+
+```
+/plugin install tedkulp --marketplace tedkulp/skills
+```
+
+On older Claude Code, add the marketplace first:
+
+```
+/plugin marketplace add tedkulp/skills
+/plugin install tedkulp@tedkulp-skills
+```
+
+Or clone anywhere, then symlink each skill you want into `~/.claude/skills/`:
 
 ```sh
 git clone https://github.com/tedkulp/skills.git ~/src/skills
